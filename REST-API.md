@@ -2,7 +2,7 @@
 ## Generally
 Route interface defined in restapi.js
 
-# REST API
+# All apis
 
 > 8080/**action**/:todo
 
