@@ -15,3 +15,12 @@
 ## Install express npm
 
 `npm install`
+
+## Copy storage to example folder
+
+`cp -r ./some-path/storage ./example`
+
+## Install npm for storage
+
+`cd ./storage`
+`npm install`
