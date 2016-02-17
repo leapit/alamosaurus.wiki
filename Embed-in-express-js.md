@@ -39,5 +39,9 @@ storage(config, permission);
 ```
 
 ## Run your expess app
-
+`mongod`
 `node ./bin/www`
+
+## Test upload file
+
+Open ./sorage/example/upload.html
