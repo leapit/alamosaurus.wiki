@@ -18,7 +18,7 @@
 
 ## Copy storage to example folder
 
-`cp -r ./some-path/storage ./example`
+`cp -r ./some-path/storage ./example/storage`
 
 ## Install npm for storage
 
