@@ -11,6 +11,7 @@
 ## Install npm for storage
 
 `cd ./storage`
+
 `npm install`
 
 ## Create config file and permission file
