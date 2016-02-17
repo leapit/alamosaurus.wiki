@@ -6,7 +6,7 @@
 
 ## Install express generator(if you never installed it)
 
-`$ npm install -g express-generator`
+`npm install -g express-generator`
 
 ## Generator your express app,simply:
 
