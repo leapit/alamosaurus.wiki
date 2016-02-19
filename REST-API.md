@@ -76,7 +76,28 @@ Return:
 {"list":[{"fid":"iktplk4c1dfae6df55386v13","field":"upload","file":"upload_0f72b32f86c787107fbee214b935b2d5.png","name":"File Model.png","size":35944,"type":"image/png","hash":null,"share":{"level":"1","to":["VJZnd0PFl","E1QwuAPKe"]},"timestamp":1455887115804,"description":"miaosu","star":0,"tag":["tag3","tag2"],"container":"my-path","thumb":"thumb_upload_0f72b32f86c787107fbee214b935b2d5.png"}]}
 ```
 
+#### 8.Add a tag to file
 
+|Path|Method|Params|Body|Query|Resp|
+|---|------|------|-----|----|----|
+| 9090/tag/:id | POST  |file id|tag id| token| add a tag to file|
+
+Return:
+```
+{"result":{"ok":1,"nModified":1,"n":1}}
+
+```
+#### 9.Remove a tag from file
+
+|Path|Method|Params|Body|Query|Resp|
+|---|------|------|-----|----|----|
+| 9090/tag/:id | DELETE  |file id|tag id| token| add a tag to file|
+
+Return:
+```
+{"result":{"ok":1,"nModified":1,"n":1}}
+
+```
 
 
 more....
