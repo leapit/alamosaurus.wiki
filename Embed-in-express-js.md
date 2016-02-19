@@ -16,14 +16,9 @@
 
 `npm install`
 
-## Copy storage to example folder
+## Install storage
 
-`cp -r ./some-path/storage ./example/storage`
-
-## Install npm for storage
-
-`cd ./storage`
-`npm install`
+`npm install @leapit/storage`
 
 ## create config file and permission file
 
@@ -32,7 +27,7 @@ see readme.md
 ## Embed storage in app.js (about line 27)
 
 ```
-var storage = require('./storage');
+var storage = require('@leapit/storage');
 var config = require('./storage.config');
 var permission = require('./storage.permission');
 storage(config, permission);
