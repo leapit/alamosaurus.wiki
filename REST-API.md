@@ -46,7 +46,7 @@ Return:
 
 |Path|Method|Params|Body|Query|Resp|
 |---|------|------|-----|----|----|
-| 9090/files/container/:id | GET  ||| token| list all files under a container|
+| 9090/files/container/:id | GET  |container id|| token| list all files under a container|
 
 Return:
 ```
@@ -69,7 +69,7 @@ Return:
 
 |Path|Method|Params|Body|Query|Resp|
 |---|------|------|-----|----|----|
-| 9090/files/tag/:id | GET  ||| token| list all files with a tag|
+| 9090/files/tag/:id | GET  |tag id|| token| list all files with a tag|
 
 Return:
 ```
