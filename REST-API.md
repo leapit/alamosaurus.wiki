@@ -65,5 +65,18 @@ Return:
 
 ```
 
+#### 7.List files with certain tag
+
+|Path|Method|Params|Body|Query|Resp|
+|---|------|------|-----|----|----|
+| 9090/files/tag/:id | GET  ||| token| list all files with a tag|
+
+Return:
+```
+{"list":[{"fid":"iktplk4c1dfae6df55386v13","field":"upload","file":"upload_0f72b32f86c787107fbee214b935b2d5.png","name":"File Model.png","size":35944,"type":"image/png","hash":null,"share":{"level":"1","to":["VJZnd0PFl","E1QwuAPKe"]},"timestamp":1455887115804,"description":"miaosu","star":0,"tag":["tag3","tag2"],"container":"my-path","thumb":"thumb_upload_0f72b32f86c787107fbee214b935b2d5.png"}]}
+```
+
+
+
 
 more....
