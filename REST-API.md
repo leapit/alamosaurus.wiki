@@ -44,7 +44,7 @@ Return:
 
 |Path|Method|Params|Body|Query|Resp|
 |---|------|------|-----|----|----|
-| 9090/files | GET  ||| token| list all files under a container|
+| 9090/files/container/:id | GET  ||| token| list all files under a container|
 
 Return:
 ```
