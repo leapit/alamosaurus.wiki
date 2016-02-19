@@ -11,8 +11,9 @@ Route interface defined in restapi.js
 | 8080/ | POST |||token | upload a local file |
 
 Return:
-
-> {"id":"V1OJYhkol","files":[{"clientid":"clientid","userid":"userid","fid":"iktefjvu16hne6df553ryudu","field":"upload","file":"upload_463a45b1c425f7563217406be4627ec4.png","name":"Analysis.png","size":26455,"type":"image/png","hash":null,"share":{"level":"1","to":["VJZnd0PFl","E1QwuAPKe"]},"timestamp":1455868359786,"description":"miaosu","star":0,"tag":["tag1","tag2"],"container":"my-path","thumb":"thumb_upload_463a45b1c425f7563217406be4627ec4.png","_id":"56c6c9c7cb33901bd71f3df0"}],"fields":[{"container":"my-path"},{"tag":"tag1"},{"tag":"tag2"},{"description":"miaosu"},{"sharelevel":"1"},{"shareto":"VJZnd0PFl"},{"shareto":"E1QwuAPKe"}],"errors":[]}
+```
+{"id":"V1OJYhkol","files":[{"clientid":"clientid","userid":"userid","fid":"iktefjvu16hne6df553ryudu","field":"upload","file":"upload_463a45b1c425f7563217406be4627ec4.png","name":"Analysis.png","size":26455,"type":"image/png","hash":null,"share":{"level":"1","to":["VJZnd0PFl","E1QwuAPKe"]},"timestamp":1455868359786,"description":"miaosu","star":0,"tag":["tag1","tag2"],"container":"my-path","thumb":"thumb_upload_463a45b1c425f7563217406be4627ec4.png","_id":"56c6c9c7cb33901bd71f3df0"}],"fields":[{"container":"my-path"},{"tag":"tag1"},{"tag":"tag2"},{"description":"miaosu"},{"sharelevel":"1"},{"shareto":"VJZnd0PFl"},{"shareto":"E1QwuAPKe"}],"errors":[]}
+```
 
 #### 2.Download file
 
