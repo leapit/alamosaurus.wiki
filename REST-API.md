@@ -10,12 +10,23 @@ Route interface defined in restapi.js
 
 |Path|Method|Params|Body|Query|Resp|
 |---|------|------|-----|----|----|
-| 8080/ | POST | |...,...| | upload a local file |
+| 8080/ | POST | |...,...|token | upload a local file |
 
 ### 2.Download file
 
 |Path|Method|Params|Body|Query|Resp|
 |---|------|------|-----|----|----|
-| 9090/file/:id | GET | |the file id| | download a remote file|
+| 9090/file/:id | GET | |the file id|token | download a remote file|
+
+### 3.Show file info
+
+|Path|Method|Params|Body|Query|Resp|
+|---|------|------|-----|----|----|
+| 9090/info/:id | GET | |the file id| token| download a remote file|
+
+Return:
+```
+{"info":{"clientid":"clientid","userid":"userid","fid":"iktefjvu16hne6df553ryudu","field":"upload","file":"upload_463a45b1c425f7563217406be4627ec4.png","name":"Analysis.png","size":26455,"type":"image/png","hash":null,"share":{"level":"1","to":["VJZnd0PFl","E1QwuAPKe"]},"timestamp":1455868359786,"description":"miaosu","star":0,"tag":["tag1","tag2"],"container":"my-path","thumb":"thumb_upload_463a45b1c425f7563217406be4627ec4.png"}}
+```
 
 more....
