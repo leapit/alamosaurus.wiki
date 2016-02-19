@@ -10,7 +10,7 @@ Route interface defined in restapi.js
 
 |Path|Method|Params|Body|Query|Resp|
 |---|------|------|-----|----|----|
-| 8080/ | POST | ...,...||token | upload a local file |
+| 8080/ | POST |||token | upload a local file |
 
 ### 2.Download file
 
