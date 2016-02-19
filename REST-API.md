@@ -40,4 +40,16 @@ Return:
 {"list":[{"fid":"iktefjvu16hne6df553ryudu","field":"upload","file":"upload_463a45b1c425f7563217406be4627ec4.png","name":"Analysis.png","size":26455,"type":"image/png","hash":null,"share":{"level":"1","to":["VJZnd0PFl","E1QwuAPKe"]},"timestamp":1455868359786,"description":"miaosu","star":0,"tag":["tag1","tag2"],"thumb":"thumb_upload_463a45b1c425f7563217406be4627ec4.png"}]}
 ```
 
+### 5.List cotainer files
+
+|Path|Method|Params|Body|Query|Resp|
+|---|------|------|-----|----|----|
+| 9090/files | GET  ||| token| list all files under a container|
+
+Return:
+```
+{"list":[{"fid":"ik92plnk0l2ee6df55d31xi7","field":"upload","file":"upload_5142bf77baf2af6a1cdc886bd26aba90.jpg","name":"File Model Json.jpg","size":38309,"type":"image/jpeg","hash":null,"share":{"level":"1","to":["VJZnd0PFl","E1QwuAPKe"]},"timestamp":1454639349728,"description":"miaosu","star":0,"tag":["tag1","tag2"],"container":"my-path","thumb":"thumb_upload_5142bf77baf2af6a1cdc886bd26aba90.jpg"}]}
+```
+
+
 more....
