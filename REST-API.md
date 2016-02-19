@@ -51,5 +51,17 @@ Return:
 {"list":[{"fid":"ik92plnk0l2ee6df55d31xi7","field":"upload","file":"upload_5142bf77baf2af6a1cdc886bd26aba90.jpg","name":"File Model Json.jpg","size":38309,"type":"image/jpeg","hash":null,"share":{"level":"1","to":["VJZnd0PFl","E1QwuAPKe"]},"timestamp":1454639349728,"description":"miaosu","star":0,"tag":["tag1","tag2"],"container":"my-path","thumb":"thumb_upload_5142bf77baf2af6a1cdc886bd26aba90.jpg"}]}
 ```
 
+### 6.Change file cotainer
+
+|Path|Method|Params|Body|Query|Resp|
+|---|------|------|-----|----|----|
+| 9090/container/:id | PUT  |file id|container id| token| change a file container|
+
+Return:
+```
+{"result":{"ok":1,"nModified":1,"n":1}}
+
+```
+
 
 more....
