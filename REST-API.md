@@ -99,6 +99,13 @@ Return:
 {"result":{"ok":1,"nModified":1,"n":1}}
 
 ```
+#### 10.List files shared to me
 
+|Path|Method|Params|Body|Query|Resp|
+|---|------|------|-----|----|----|
+| 9090/files/share | GET  ||| token| show all files shared to me|
 
-more....
+Return:
+```
+{"list":[{"fid":"ikyqkk0w0y48e6df55aokwax","field":"upload","file":"upload_aaf6e11ddec3156c5eea9cd29577110e.png","name":"mb.png","size":57325,"type":"image/png","hash":null,"share":{"level":"1","to":["wojiaotanzhiguo","E1QwuAPKe","userid"]},"timestamp":1456191079520,"description":"miaosu","star":0,"tag":["tag1","tag2"],"container":"my-path","thumb":"thumb_upload_aaf6e11ddec3156c5eea9cd29577110e.png"}]}
+```
